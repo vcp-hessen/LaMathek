@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { queryKeys } from '../api/queryKeys'
-import { toTypedSchema } from '@vee-validate/zod'
+import { toTypedSchema } from '../utils/zodTypedSchema'
 import { useMutation, useQueryClient } from '@tanstack/vue-query'
 import { useForm } from 'vee-validate'
 import { computed, ref, watch } from 'vue'
