@@ -7,7 +7,7 @@ COPY web/ ./
 COPY server/lamathek/domain /src/server/lamathek/domain
 RUN npm run build
 
-FROM python:3.12-slim-bookworm
+FROM python:3.15-slim-bookworm
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
         libcairo2 \
